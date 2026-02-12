@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-clinical-950 text-clinical-100 font-sans antialiased;
+    background-image: 
+      radial-gradient(circle at 20% 50%, rgba(107, 121, 141, 0.03) 0%, transparent 50%),
+      radial-gradient(circle at 80% 80%, rgba(107, 121, 141, 0.03) 0%, transparent 50%);
+  }
+}
+
+@layer components {
+  .clinical-panel {
+    @apply bg-clinical-900/50 border border-clinical-700/50 rounded-lg backdrop-blur-sm;
+  }
+  
+  .clinical-text {
+    @apply text-clinical-300 font-light tracking-wide;
+  }
+}
